@@ -1,1 +1,73 @@
 # number-compare
+
+A page that compares the numbers 0–100 across languages, in native script and in Latin. Beside each
+word it can show an “isolating” version made from the language's own smaller numbers (37 → seven +
+thirty, 40 → four + ten), so you can see how far the real word has fused.
+
+There is one tab per family, and a Compare tab that mixes languages from any of them.
+
+## Use it
+
+`page/` is the finished page. It loads its data with `fetch`, so serve it over HTTP:
+
+```bash
+python3 -m http.server --directory page
+```
+
+## Build and check
+
+```bash
+./build.sh
+```
+
+```bash
+node tests/check.js
+```
+
+The build needs only Python 3.12 or later. The check needs Playwright with Chromium.
+
+| Path | What it is |
+|---|---|
+| `template.html` | The page: styles, script and notes, without the language lists |
+| `build/<family>.py` | A family's words, its transliteration and its language list with sources |
+| `build/page.py` | Puts the language lists into the template |
+| `sources/` | Word lists extracted from CLDR, Wiktionary and others, which the build reads |
+| `extract/` | How those lists were extracted. Needs PyICU and the original downloads in `raw/` (not kept) |
+| `page/` | Build output. Don't edit by hand |
+
+A data row is `[language, number, native, Latin, strict transliteration or "", flag, variants]`.
+Flag `1` puts a star on the word.
+
+## What the star means
+
+A starred word was built by rule or read by hand, and is not given in that form by the source. Each
+language's note on the page says which words these are and why. A dash means the source has no form.
+Some scripts are conversions from a romanised source, and the notes say so.
+
+## Add a family
+
+1. Write `build/<family>.py`, which writes `page/<family>.json` and `build/out/<family>.js`. Language
+   ids must be unique across families.
+2. Add it to `build.sh` and `build/page.py`.
+3. In `template.html`, add the list placeholder, one entry in `FAM`, a `[data-hue=…]` colour set and
+   the `data-fam="…"` notes. The tab and its place in Compare follow from that.
+4. Add its data file to `FAMILIES` in `tests/check.js`.
+
+## Sources and licences
+
+Every language names and links its source on the page. The main ones:
+
+- [CLDR](https://github.com/unicode-org/cldr) number spelling rules, © Unicode, Inc., under the
+  [Unicode License](https://www.unicode.org/license.txt)
+- [Wiktionary](https://en.wiktionary.org/wiki/Module:number_list) number modules, by Wiktionary's
+  contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); changed here by
+  normalising, transliterating and correcting. Data taken from them stays under that licence
+- [Numeral Systems of the World's Languages](https://lingweb.eva.mpg.de/channumerals/), ed. Eugene
+  Chan; the linguist who supplied each list is named on the page
+- [Wikivoyage](https://en.wikivoyage.org/wiki/Sinhala_phrasebook) (Sinhala, CC BY-SA 4.0) and
+  [Dhyas Konkani](https://dhyaskonkani.com/)
+- Duroiselle 2007, *Pali grammar*; Emmerick 1992, “Iranian”, in Gvozdanović (ed.), *Indo-European
+  Numerals*; Kent 1953, *Old Persian*; Windfuhr (ed.) 2009, *The Iranian Languages*. Page numbers are
+  on the page
+
+No licence has been chosen yet for the code.
