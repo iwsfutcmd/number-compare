@@ -4,4 +4,4 @@ set -e
 cd "$(dirname "$0")"
 export PYTHONUTF8=1
 mkdir -p build/out
-for f in indo_aryan iranian nuristani dravidian page; do python3 "build/$f.py" > "build/out/$f.log"; done
+for f in indo_aryan iranian nuristani dravidian europe page; do python3 "build/$f.py" > "build/out/$f.log"; done

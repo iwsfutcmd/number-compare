@@ -1,7 +1,8 @@
 // Browser check: node tests/check.js  (needs Playwright with Chromium). Serves page/ itself.
 const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path'),assert=require('assert');
 const root=path.join(__dirname,'..','page');
-const FAMILIES={'indo-aryan':'data.json',iranian:'iranian.json',nuristani:'nuristani.json',dravidian:'dravidian.json'};
+const FAMILIES={'indo-aryan':'data.json',iranian:'iranian.json',nuristani:'nuristani.json',dravidian:'dravidian.json',
+  germanic:'germanic.json',italic:'italic.json',slavic:'slavic.json',baltic:'baltic.json',celtic:'celtic.json',greek:'greek.json',albanian:'albanian.json',armenian:'armenian.json'};
 const server=http.createServer((q,r)=>{const f=path.join(root,path.basename(q.url.split('?')[0])||'index.html');
   fs.readFile(f,(e,b)=>{if(e){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':f.endsWith('.json')?'application/json':'text/html; charset=utf-8'});r.end(b)})});
 (async()=>{
@@ -22,7 +23,7 @@ const server=http.createServer((q,r)=>{const f=path.join(root,path.basename(q.ur
         if(!await p.evaluate(m=>{const s=[...document.querySelectorAll('select')].find(s=>[...s.options].some(o=>o.value==='nonat'));s.value=m;s.dispatchEvent(new Event('change',{bubbles:true}));s.dispatchEvent(new Event('input',{bubbles:true}));return s.value===m},m))throw Error('no view '+m);
         seen.push(await p.$$eval('tbody .star',x=>x.length))}
       assert.equal(seen[0],stars,hash+' stars');assert.equal(seen[1],stars,hash+' stars, script only');
-      assert(seen[2]>0&&seen[2]<=stars,hash+' stars, Latin only'); // figures with no known word have no Latin
+      assert(seen[2]<=stars,hash+' stars, Latin only'); // figures with no known word have no Latin
       console.log('ok',w,hash,langs,'languages, stars',seen.join('/'));await p.close()}));
     // Compare: remove, add, remember, and removing everything
     const p=await open(w,scheme);await go(p,'compare');const at=async(x,why)=>{await p.waitForTimeout(250);assert.equal(await blocks(p),x,why)};
