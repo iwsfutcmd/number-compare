@@ -17,6 +17,7 @@ for mark, family in (
     ("TOCHARIAN", "tocharian"),
     ("ANATOLIAN", "anatolian"),
     ("SEMITIC", "semitic"),
+    ("TURKIC", "turkic"),
 ):
     mark = f"/*{mark}*/"
     assert p.count(mark) == 1, mark

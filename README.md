@@ -74,6 +74,8 @@ Every language names and links its source on the page. The main ones:
 - For Semitic: Beeston 1962, *A Descriptive Grammar of Epigraphic South Arabian*; Bordreuil & Pardee 2009, *A Manual
   of Ugaritic*; Krahmalkov 2000, *A Phoenician-Punic Grammar*; Lambdin 1978, *Introduction to Classical Ethiopic*;
   Muraoka 2005, *Classical Syriac*; Sivan 2001, *A Grammar of the Ugaritic Language*; Ungnad & Matouš 1992, *Akkadian
-  Grammar*. Page numbers are on the page
+  Grammar*
+- For Turkic: Eckmann 1966, *Chagatay Manual*; Erdal 2004, *A Grammar of Old Turkic*; Johanson 2021, *Turkic*;
+  Schluessel 2018, *An Introduction to Chaghatay*. Page numbers are on the page
 
 No licence has been chosen yet for the code.

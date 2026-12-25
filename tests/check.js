@@ -2,7 +2,7 @@
 const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path'),assert=require('assert');
 const root=path.join(__dirname,'..','page');
 const FAMILIES={'indo-aryan':'data.json',iranian:'iranian.json',nuristani:'nuristani.json',dravidian:'dravidian.json',
-  germanic:'germanic.json',italic:'italic.json',slavic:'slavic.json',baltic:'baltic.json',celtic:'celtic.json',greek:'greek.json',albanian:'albanian.json',armenian:'armenian.json',tocharian:'tocharian.json',anatolian:'anatolian.json',semitic:'semitic.json'};
+  germanic:'germanic.json',italic:'italic.json',slavic:'slavic.json',baltic:'baltic.json',celtic:'celtic.json',greek:'greek.json',albanian:'albanian.json',armenian:'armenian.json',tocharian:'tocharian.json',anatolian:'anatolian.json',semitic:'semitic.json',turkic:'turkic.json'};
 const server=http.createServer((q,r)=>{const f=path.join(root,path.basename(q.url.split('?')[0])||'index.html');
   fs.readFile(f,(e,b)=>{if(e){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':f.endsWith('.json')?'application/json':'text/html; charset=utf-8'});r.end(b)})});
 (async()=>{
