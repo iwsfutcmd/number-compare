@@ -282,6 +282,62 @@ twenties(
 )
 twenties("gd", range(41, 100), lambda s, u: s + " is " + u)
 
+
+# ---- Tocharian and Anatolian --------------------------------------------------------------------------
+# Tocharian: Winter in Gvozdanović (ed.) 1992, pp. 98-122, read from the page images. The Brahmi it was
+# written in has no Unicode encoding for its own letters, so the words are in transliteration only.
+def attested(l, text, star=0):
+    for part in text.split(";"):
+        n, w = part.strip().split(" ", 1)
+        w, *v = [x.strip() for x in w.split("|")]
+        put(l, int(n), w, star, v)
+
+
+attested(
+    "xto",
+    """1 sas|säṃ; 2 wu|we; 3 tre|tri; 4 śtwar; 5 päñ; 6 ṣäk|ṣäkk; 7 ṣpät; 8 okät; 9 ñu; 10 śäk|śäkk;
+    11 śäk-ṣapi; 12 śäk-wepi; 13 śäk-täryāpi; 15 śäk-päñpi; 16 śäk-ṣäkpi; 18 śäk-okätpi|śäkk-okätpi; 20 wiki|wīki|viki;
+    21 wiki ṣapi|wiki śkaṃ ṣapi; 25 wiki päñpi; 28 wiki okätpi|viki okätpi; 29 wiki ñupi; 30 taryāk; 32 taryāk wepi;
+    35 taryāk-päñpi; 36 taryāk ṣäkpi; 40 śtwarāk; 50 pñāk; 60 säksäk; 64 säksäk śtwarpi; 70 ṣäptuk; 77 ṣäptuk ṣpätpi;
+    80 oktuk; 88 oktuk okätpi; 90 nmuk; 95 nmuk pänpi; 100 känt""",
+)
+attested("xto", "14 śäk-śtwarpi; 17 śäk-ṣpätpi; 19 śäk-ñupi", 1)
+PI = "ṣapi wepi täryāpi śtwarpi päñpi ṣäkpi ṣpätpi okätpi ñupi".split()
+attested(
+    "txb",
+    """1 ṣe|sana; 2 wi; 3 trai|tarya; 4 śtwer|śwer|śtwāra|śwāra; 5 piś|pīś; 6 ṣkas|ṣkass|ṣkäs|ṣkäss; 7 ṣukt|ṣuk; 8 okt|ok; 9 ñu;
+    10 śak|śäk; 11 śak-ṣe; 12 śak-wi; 13 śak-trai|śak-tarya; 14 śak-śtwer|śak-śwer|śäk-śtwer|śak-śtwāra;
+    15 śak-piś|śäk-piś; 16 śak-ṣkäs|śa-skas; 17 śak-ṣuk|śäk-ṣukt-o; 18 śak-okt|śak-ok|śäk-okt; 19 śak-ñu;
+    20 ikäṃ|īkäṃ|ikaṃ; 21 ikäṃ ṣe; 22 ikäṃ wi; 23 ikäṃ trai; 24 ikäṃ śwer; 25 ikäṃ piś; 26 ikäṃ ṣkas; 27 ikäṃ ṣuk;
+    28 ikäṃ okt; 29 ikäṃ ñu; 30 täryāka; 32 täryāka wī; 37 täryāka ṣukt; 40 śtwārka|śtvārka; 50 piśāka|pśāka;
+    60 ṣkaska|ṣkäska; 64 ṣkaska śtwāra; 66 ṣkaska ṣkas; 70 ṣuktaṅka; 80 oktaṅka|oktaṃka|oktamka; 81 oktaṅka ṣe;
+    90 ñuṅka|ñumka; 96 ñumka ṣkass-o; 100 kante|känte""",
+)
+for n in range(21, 100):
+    if n % 10:
+        for l, end in ("xto", PI[n % 10 - 1]), ("txb", L["txb"][n % 10][2]):
+            if n not in L[l]:
+                put(l, n, L[l][n // 10 * 10][2] + " " + end, 1)
+
+# Anatolian: Eichner in the same volume, pp. 29-96, and Kloekhorst 2008. (language, number, signs, reading,
+# star if the word behind a figure is a reconstruction, variants)
+for l, n, w, r, star, v in (
+    ("hit", 1, "𒁹𒅖", "šīš", 1, [["𒅆𒄿𒂊𒂖", "šiyēl"]]),
+    ("hit", 3, "𒐈𒂊𒌍", "teriyēš", 1, [["𒋼𒊑𒅀𒀸", "teriyaš"]]),
+    ("hit", 4, "𒈪𒂊𒉿𒀸", "miewaš", 0, [["𒈪𒂊𒅀𒉿𒀸", "mieyawaš"]]),
+    ("hit", 7, "𒅆𒅁𒋫𒈪𒅀", "šiptamiya", 1, []),
+    ("xlu", 4, "𒈠𒀀𒌋𒉿𒀀𒋾", "māuwāti", 0, []),
+    ("xlu", 9, "𒐎𒌦𒍝", "nunza", 1, []),
+    ("hlu", 2, "𔖳𔑢𔗬𔖩", "tuwinzi", 0, []),
+    ("hlu", 3, "𔖸𔖪", "tarinza", 1, []),
+    ("hlu", 4, "𔖻𔗬𔖩", "mawinzi", 1, []),
+    ("hlu", 9, "𔖿𔖪", "nunza", 1, []),
+    ("xlc", 2, "𐊋𐊂𐊆", "kbi", 0, []),
+    ("xlc", 12, "𐊗𐊒𐊖𐊑𐊗𐊆", "tusñti", 0, []),
+):
+    L.setdefault(l, {})[n] = [l, n, w, N(r), "", star, [[a, b, b] for a, b in v]]
+
+
 # ---- languages ---------------------------------------------------------------------------------------
 W, C = (
     "https://en.wiktionary.org/wiki/Module:number_list/data/",
@@ -738,6 +794,68 @@ FAMILIES = {
             "Armenian-Western",
             "The source is romanised, so the Armenian spelling, in traditional orthography, is mine. The Latin follows the source and shows the Western sounds: մէկ is meg. "
             + X31,
+        ),
+    ],
+}
+
+WINTER = "Winter in Gvozdanović 1992, pp. 98–122"
+FAMILIES |= {
+    "tocharian": [
+        lang(
+            "xto",
+            "Tocharian A",
+            "",
+            "Latn",
+            "tt",
+            WINTER,
+            note="Also called Agnean or East Tocharian. The main forms of 1–3 are masculine, with the feminine beside them. Units after a ten take -pi. 14 and 24 aren’t attested, and 17, 19, 22, 23, 26 and 27 only as ordinals, so those are starred, as are compounds above 30 that the source doesn’t cite.",
+        ),
+        lang(
+            "txb",
+            "Tocharian B",
+            "",
+            "Latn",
+            "tt",
+            WINTER,
+            note="Also called Kuchean or West Tocharian. The main forms of 1, 3 and 4 are masculine, with the feminine beside them. 81 is taken from 681. The -o in 17 and 96 is an extra vowel found in verse. Compounds above 30 that the source doesn’t cite are starred.",
+        ),
+    ],
+    "anatolian": [
+        lang(
+            "hit",
+            "Hittite",
+            "",
+            "Xsux",
+            "ot",
+            "Kloekhorst 2008, pp. 571, 750–751, 755, 872–873; Eichner in Gvozdanović 1992, pp. 76–85",
+            note="1 and 3 are written as a figure plus an ending; the variants, “of one” and “of three”, are spelled out. 4 is used of the sun god’s team of four horses. 7 is known only inside šiptamiya, the name of a “seven-drink”, which is what is shown.",
+        ),
+        lang(
+            "xlu",
+            "Cuneiform Luwian",
+            "",
+            "Xsux",
+            "ot",
+            "Eichner in Gvozdanović 1992, pp. 78, 87; Kloekhorst 2008, p. 571",
+            note="4 is the form “with four”. 9 is a figure plus -un-za.",
+        ),
+        lang(
+            "hlu",
+            "Hieroglyphic Luwian",
+            "",
+            "Hluw",
+            "ot",
+            "Eichner in Gvozdanović 1992, pp. 78–79, 87; Kloekhorst 2008, pp. 571, 826",
+            note="All four are figures with endings. Only 2 also has its whole word spelled out. The endings are accusative or nominative plural. Whether 4 began maw- or miw- is disputed.",
+        ),
+        lang(
+            "xlc",
+            "Lycian",
+            "𐊗𐊕𐊐𐊎𐊆𐊍𐊆",
+            "Lyci",
+            "ot",
+            "Eichner in Gvozdanović 1992, pp. 90–91; Kloekhorst 2008, p. 826",
+            note="kbi means “other, second”. 12 is identified from the Letoon trilingual, where Greek has “the twelve gods”. Other number words survive, such as sñta, aitãta, nuñtãta and kbisñtãta, but what they count is disputed, so they are left out.",
         ),
     ],
 }

@@ -2,7 +2,7 @@
 const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path'),assert=require('assert');
 const root=path.join(__dirname,'..','page');
 const FAMILIES={'indo-aryan':'data.json',iranian:'iranian.json',nuristani:'nuristani.json',dravidian:'dravidian.json',
-  germanic:'germanic.json',italic:'italic.json',slavic:'slavic.json',baltic:'baltic.json',celtic:'celtic.json',greek:'greek.json',albanian:'albanian.json',armenian:'armenian.json'};
+  germanic:'germanic.json',italic:'italic.json',slavic:'slavic.json',baltic:'baltic.json',celtic:'celtic.json',greek:'greek.json',albanian:'albanian.json',armenian:'armenian.json',tocharian:'tocharian.json',anatolian:'anatolian.json'};
 const server=http.createServer((q,r)=>{const f=path.join(root,path.basename(q.url.split('?')[0])||'index.html');
   fs.readFile(f,(e,b)=>{if(e){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':f.endsWith('.json')?'application/json':'text/html; charset=utf-8'});r.end(b)})});
 (async()=>{
@@ -17,6 +17,10 @@ const server=http.createServer((q,r)=>{const f=path.join(root,path.basename(q.ur
     await Promise.all(Object.entries(FAMILIES).map(async([hash,file])=>{
       const p=await open(w,scheme);await go(p,hash);await fits(p,w);
       const rows=JSON.parse(fs.readFileSync(path.join(root,file),'utf8')),langs=new Set(rows.map(r=>r[0])).size,stars=rows.filter(r=>r[5]).length;
+      await p.waitForSelector('.form,.lost');
+      // a family with no word for the opening number offers the numbers that have one
+      if(!rows.some(r=>r[1]===37)){assert(!await p.$('.form'));const b=await p.$$eval('.lost button',x=>x.map(y=>+y.textContent));
+        assert.deepEqual(b,[...new Set(rows.map(r=>r[1]))].sort((x,y)=>x-y));await p.click('.lost button')}
       await p.waitForFunction(n=>document.querySelectorAll('.form').length===n,langs);
       assert.equal(await p.$$eval('tbody td',x=>x.length),langs*2*101,hash+' cells');
       const seen=[];for(const m of ['','nolat','nonat']){

@@ -30,7 +30,7 @@ The build needs only Python 3.12 or later. The check needs Playwright with Chrom
 |---|---|
 | `template.html` | The page: styles, script and notes, without the language lists |
 | `build/<family>.py` | A family's words, its transliteration and its language list with sources |
-| `build/europe.py` | The same for the eight branches from Armenian to Italic, which share their sources |
+| `build/europe.py` | The same for the other branches of Indo-European |
 | `build/page.py` | Puts the language lists into the template |
 | `sources/` | Word lists extracted from CLDR, Wiktionary and others, which the build reads |
 | `extract/` | How those lists were extracted. Needs PyICU and the original downloads in `raw/` (not kept) |
@@ -67,8 +67,9 @@ Every language names and links its source on the page. The main ones:
   Chan; the linguist who supplied each list is named on the page
 - [Wikivoyage](https://en.wikivoyage.org/wiki/Sinhala_phrasebook) (Sinhala, CC BY-SA 4.0) and
   [Dhyas Konkani](https://dhyaskonkani.com/)
-- Duroiselle 2007, *Pali grammar*; Emmerick 1992, “Iranian”, in Gvozdanović (ed.), *Indo-European
-  Numerals*; Kent 1953, *Old Persian*; Windfuhr (ed.) 2009, *The Iranian Languages*; van
+- Duroiselle 2007, *Pali grammar*; Emmerick, Eichner and Winter 1992, in Gvozdanović (ed.), *Indo-European
+  Numerals*; Kent 1953, *Old Persian*; Kloekhorst 2008, *Etymological
+  Dictionary of the Hittite Inherited Lexicon*; Windfuhr (ed.) 2009, *The Iranian Languages*; van
   Emde Boas et al. 2019, *The Cambridge Grammar of Classical Greek*. Page numbers are
   on the page
 
