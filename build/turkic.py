@@ -234,7 +234,9 @@ for n in range(11, 90):
         a, b = L["otk"][n % 10], L["otk"][n - n % 10 + 10]
         put("otk", n, a[2] + " " + b[2], a[3] + " " + b[3], int(n not in (11, 21, 22, 34, 35, 88)))
 
-ERDAL = "bir iki üč tört beš altï yeti säkiz tokuz on yegirmi otuz kïrk älig altmïš yetmiš säkiz_on tokuz_on yüz".split()
+ERDAL = (
+    "bir iki üč tört beš altï yeti säkiz tokuz on yegirmi otuz kïrk älig altmïš yetmiš säkiz_on tokuz_on yüz".split()
+)
 for n, r in zip(KEYS, ERDAL):
     r = [x.replace("_", " ") for x in r.split("|")]
     w = WIKT["oui"][str(n)][0]

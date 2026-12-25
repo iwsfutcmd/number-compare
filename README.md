@@ -31,7 +31,8 @@ The build needs only Python 3.12 or later. The check needs Playwright with Chrom
 | `template.html` | The page: styles, script and notes, without the language lists |
 | `build/<family>.py` | A family's words, its transliteration and its language list with sources |
 | `build/europe.py` | The same for the other branches of Indo-European |
-| `build/page.py` | Puts the language lists into the template |
+| `build/proto.py` | The reconstructed languages, added after the family builds to each family's files |
+| `build/page.py` | Puts the language lists into the template, and asks for the letters that carry combining marks |
 | `sources/` | Word lists extracted from CLDR, Wiktionary and others, which the build reads |
 | `extract/` | How those lists were extracted. Needs PyICU and the original downloads in `raw/` (not kept) |
 | `page/` | Build output. Don't edit by hand |
@@ -75,6 +76,9 @@ Every language names and links its source on the page. The main ones:
   of Ugaritic*; Krahmalkov 2000, *A Phoenician-Punic Grammar*; Lambdin 1978, *Introduction to Classical Ethiopic*;
   Muraoka 2005, *Classical Syriac*; Sivan 2001, *A Grammar of the Ugaritic Language*; Ungnad & Matouš 1992, *Akkadian
   Grammar*
+- For the proto-languages: Wiktionary's reconstructions; Beekes 2011, *Comparative Indo-European Linguistics*;
+  Comrie in Gvozdanović 1992; Huehnergard 2019 in *The Semitic Languages*; Johanson 2021, *Turkic*; Krishnamurti
+  2003, *The Dravidian Languages*; Ringe 2017, *From Proto-Indo-European to Proto-Germanic*
 - For Turkic: Eckmann 1966, *Chagatay Manual*; Erdal 2004, *A Grammar of Old Turkic*; Johanson 2021, *Turkic*;
   Schluessel 2018, *An Introduction to Chaghatay*. Page numbers are on the page
 
