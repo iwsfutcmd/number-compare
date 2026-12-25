@@ -23,6 +23,9 @@ const server=http.createServer((q,r)=>{const f=path.join(root,path.basename(q.ur
         assert.deepEqual(b,[...new Set(rows.map(r=>r[1]))].sort((x,y)=>x-y));await p.click('.lost button')}
       await p.waitForFunction(n=>document.querySelectorAll('.form').length===n,langs);
       assert.equal(await p.$$eval('tbody td',x=>x.length),langs*2*101,hash+' cells');
+      // Nastaliq only for the languages written in it; Naskh for every other Arabic-script one
+      for(const [tag,font] of await p.$$eval('[lang$=Arab]',x=>x.map(e=>[e.lang,getComputedStyle(e).fontFamily])))
+        assert.equal(/Nastaliq/.test(font),/^(ur|pnb|skr|ks|brh)-/.test(tag),tag+' is set in '+font);
       const seen=[];for(const m of ['','nolat','nonat']){
         if(!await p.evaluate(m=>{const s=[...document.querySelectorAll('select')].find(s=>[...s.options].some(o=>o.value==='nonat'));s.value=m;s.dispatchEvent(new Event('change',{bubbles:true}));s.dispatchEvent(new Event('input',{bubbles:true}));return s.value===m},m))throw Error('no view '+m);
         seen.push(await p.$$eval('tbody .star',x=>x.length))}
