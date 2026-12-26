@@ -34,7 +34,7 @@ The build needs only Python 3.12 or later. The check needs Playwright with Chrom
 | `build/page.py` | Makes `page/` of the three |
 | `page/` | Build output. Don't edit by hand |
 
-The scripts that first extracted and built the words are in this repository's history, up to commit 8464c4e.
+The scripts that first extracted and built the words are in this repository's history, up to commit 227bb8d.
 
 A data row is `[language, number, native, Latin, strict transliteration or "", flag, variants]`.
 Flag `1` puts a star on the word.
@@ -76,6 +76,9 @@ Every language names and links its source on the page. The main ones:
   of Ugaritic*; Krahmalkov 2000, *A Phoenician-Punic Grammar*; Lambdin 1978, *Introduction to Classical Ethiopic*;
   Muraoka 2005, *Classical Syriac*; Sivan 2001, *A Grammar of the Ugaritic Language*; Ungnad & Matouš 1992, *Akkadian
   Grammar*
+- For the proto-languages: Wiktionary's reconstructions; Beekes 2011, *Comparative Indo-European Linguistics*;
+  Comrie in Gvozdanović 1992; Huehnergard 2019 in *The Semitic Languages*; Johanson 2021, *Turkic*; Krishnamurti
+  2003, *The Dravidian Languages*; Ringe 2017, *From Proto-Indo-European to Proto-Germanic*
 - For Turkic: Eckmann 1966, *Chagatay Manual*; Erdal 2004, *A Grammar of Old Turkic*; Johanson 2021, *Turkic*;
   Schluessel 2018, *An Introduction to Chaghatay*. Page numbers are on the page
 

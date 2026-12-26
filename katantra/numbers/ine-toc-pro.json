@@ -1,0 +1,23 @@
+{
+ "id": "ine-toc-pro",
+ "tag": "ine-Latn-x-proto-toc",
+ "name": "Proto-Tocharian",
+ "family": "tocharian",
+ "order": {"teens": "tens", "above": "tens"},
+ "license": "CC-BY-SA-4.0",
+ "sources": [{"cite": "Wiktionary", "url": "https://en.wiktionary.org/wiki/Module:number_list/data/ine-toc-pro"}],
+ "notes": "ä is a short central vowel. The source has no word for 7. 30 is from its Proto-Indo-European entry.",
+ "words": {
+  "1": {"text": "*sems"},
+  "2": {"text": "*wë"},
+  "3": {"text": "*treyä"},
+  "4": {"text": "*ćätwerä"},
+  "5": {"text": "*p'ä́ñćä"},
+  "6": {"text": "*ṣäks"},
+  "8": {"text": "*óktu"},
+  "9": {"text": "*ñäwä"},
+  "10": {"text": "*ćäkä"},
+  "30": {"text": "*täryākā"},
+  "100": {"text": "*känte"}
+ }
+}

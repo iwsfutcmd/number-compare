@@ -1,0 +1,31 @@
+{
+ "id": "ine-pro",
+ "tag": "ine-Latn-x-proto",
+ "name": "Proto-Indo-European",
+ "family": "indo-european",
+ "order": {"teens": "ones", "above": "ones"},
+ "license": "CC-BY-SA-4.0",
+ "sources": [{"cite": "Wiktionary", "url": "https://en.wiktionary.org/wiki/Module:number_list/data/ine-pro"}],
+ "notes": "The version Wiktionary builds its etymologies on. There were two words for “one”: *h₁óynos gave Latin ūnus and English one, and *sḗm gave Greek heîs. The other two columns are the same language as two textbooks reconstruct it.",
+ "words": {
+  "1": {"text": "*h₁óynos", "also": [{"text": "*sḗm"}]},
+  "2": {"text": "*dwóh₁"},
+  "3": {"text": "*tréyes"},
+  "4": {"text": "*kʷetwóres"},
+  "5": {"text": "*pénkʷe"},
+  "6": {"text": "*swéḱs"},
+  "7": {"text": "*septḿ̥"},
+  "8": {"text": "*oḱtṓw"},
+  "9": {"text": "*h₁néwn̥"},
+  "10": {"text": "*déḱm̥"},
+  "20": {"text": "*wídḱm̥ti"},
+  "30": {"text": "*tridḱómth₂"},
+  "40": {"text": "*kʷétwr̥dḱomth₂"},
+  "50": {"text": "*pénkʷedḱomth₂"},
+  "60": {"text": "*swéḱsdḱomth₂"},
+  "70": {"text": "*septḿ̥dḱomth₂"},
+  "80": {"text": "*oḱtṓdḱomth₂"},
+  "90": {"text": "*h₁néwn̥dḱomth₂"},
+  "100": {"text": "*ḱm̥tóm"}
+ }
+}

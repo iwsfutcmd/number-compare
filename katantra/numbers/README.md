@@ -1,10 +1,12 @@
 # numbers/
 
-The number words of 238 languages, 0 to 100 as far as their sources go, one file a language (`schemas/numbers.schema.json`; how to
+The number words of 259 languages, 21 of them reconstructed, 0 to 100 as far as their sources go, one file a language (`schemas/numbers.schema.json`; how to
 read one: `spec/README.md`). From [number-compare](https://github.com/iwsfutcmd/number-compare), whose page compares them.
 
 - Edit a file directly. Anything no source gives in that form is `"built": "word"` (or `"latin"`, where only its reading is), and
   `notes` says why. Leave a gap rather than guess an irregular form.
+- A reconstructed language is `ine-pro`, `gem-pro`: Wiktionary's code, or whose reconstruction it is (`ine-beekes`). Its tag says
+  `-x-proto`, and its words have the asterisk. `notes` says whose version it is, since scholars differ.
 - Prefer CLDR's number rules, then Wiktionary's number modules, then grammars and Chan's lists. Cite what a file rests on.
 - Text is NFC, invisible characters as `\u` escapes.
 

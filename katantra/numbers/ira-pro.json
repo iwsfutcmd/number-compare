@@ -1,0 +1,27 @@
+{
+ "id": "ira-pro",
+ "tag": "ira-Latn-x-proto",
+ "name": "Proto-Iranian",
+ "family": "iranian",
+ "order": {"teens": "ones", "above": "ones"},
+ "license": "CC-BY-SA-4.0",
+ "sources": [{"cite": "Wiktionary", "url": "https://en.wiktionary.org/wiki/Module:number_list/data/ira-pro"}],
+ "notes": "c is a “ts”. The source has no word for 30, 70, 80, 90 or 100, and of the compounds only 11.",
+ "words": {
+  "1": {"text": "*Háywah"},
+  "2": {"text": "*dwáH"},
+  "3": {"text": "*θráyah"},
+  "4": {"text": "*čaθwā́rah"},
+  "5": {"text": "*pánča"},
+  "6": {"text": "*xšwáš"},
+  "7": {"text": "*haptá"},
+  "8": {"text": "*Haštā́"},
+  "9": {"text": "*Hnáwa"},
+  "10": {"text": "*dáca"},
+  "11": {"text": "*Háywadaca"},
+  "20": {"text": "*HwiHcati"},
+  "40": {"text": "*čatwārHcát"},
+  "50": {"text": "*pančaHcát"},
+  "60": {"text": "*xšwáštiš"}
+ }
+}

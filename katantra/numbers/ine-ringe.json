@@ -1,0 +1,24 @@
+{
+ "id": "ine-ringe",
+ "tag": "ine-Latn-x-proto-ringe",
+ "name": "Proto-Indo-European (Ringe)",
+ "family": "indo-european",
+ "order": {"teens": "ones", "above": "ones"},
+ "license": "CC-BY-SA-4.0",
+ "sources": [{"cite": "Ringe 2017, pp. 66–68"}],
+ "notes": "The masculine forms. Ringe takes *sḗm as the basic word for “one”, and *óynos as “single”. The higher tens are said to end in *dḱṓmd, but no whole word is given.",
+ "words": {
+  "1": {"text": "*sḗm", "also": [{"text": "*óynos"}]},
+  "2": {"text": "*dwóh₁", "also": [{"text": "*dwó"}]},
+  "3": {"text": "*tréyes"},
+  "4": {"text": "*kʷetwóres"},
+  "5": {"text": "*pénkʷe"},
+  "6": {"text": "*swéḱs"},
+  "7": {"text": "*septḿ̥"},
+  "8": {"text": "*oḱtṓw"},
+  "9": {"text": "*(h₁)néwn̥"},
+  "10": {"text": "*déḱm̥d"},
+  "20": {"text": "*wī́ḱm̥tih₁"},
+  "100": {"text": "*ḱm̥tóm"}
+ }
+}

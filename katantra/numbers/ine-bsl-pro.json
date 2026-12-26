@@ -1,0 +1,25 @@
+{
+ "id": "ine-bsl-pro",
+ "tag": "ine-Latn-x-proto-bsl",
+ "name": "Proto-Balto-Slavic",
+ "family": "indo-european",
+ "order": {"teens": "ones", "above": "tens"},
+ "license": "CC-BY-SA-4.0",
+ "sources": [{"cite": "Wiktionary", "url": "https://en.wiktionary.org/wiki/Module:number_list/data/ine-bsl-pro"}],
+ "notes": "The ancestor of the Baltic and Slavic tabs. ˀ marks a glottal catch in the syllable.",
+ "words": {
+  "1": {"text": "*aiˀnas"},
+  "2": {"text": "*duwōˀ"},
+  "3": {"text": "*tríjes"},
+  "4": {"text": "*ketū́res"},
+  "5": {"text": "*pénki"},
+  "6": {"text": "*šéš"},
+  "7": {"text": "*septín"},
+  "8": {"text": "*aśtṓ"},
+  "9": {"text": "*néwin"},
+  "10": {"text": "*déśimt"},
+  "20": {"text": "*dwideśimt"},
+  "90": {"text": "*newin(t)śimtan"},
+  "100": {"text": "*śímtan"}
+ }
+}

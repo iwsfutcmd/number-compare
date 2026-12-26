@@ -1,0 +1,23 @@
+{
+ "id": "iir-nur-pro",
+ "tag": "iir-Latn-x-proto-nur",
+ "name": "Proto-Nuristani",
+ "family": "nuristani",
+ "order": {"teens": "ones", "above": "tens"},
+ "license": "CC-BY-SA-4.0",
+ "sources": [{"cite": "Wiktionary", "url": "https://en.wiktionary.org/wiki/Category:Proto-Nuristani_numerals"}],
+ "notes": "The least certain list here. It rests largely on Strand’s lexicon of today’s languages, and Wiktionary’s editors have proposed deleting the entries for 8 and 20. *ṣowa is probably a loan from Indo-Aryan.",
+ "words": {
+  "1": {"text": "*eka"},
+  "2": {"text": "*dū"},
+  "3": {"text": "*tre"},
+  "4": {"text": "*čatwāra"},
+  "5": {"text": "*panča"},
+  "6": {"text": "*ṣowa"},
+  "7": {"text": "*satta"},
+  "8": {"text": "*actā̆"},
+  "9": {"text": "*no"},
+  "10": {"text": "*daca"},
+  "20": {"text": "*wī̆cati"}
+ }
+}

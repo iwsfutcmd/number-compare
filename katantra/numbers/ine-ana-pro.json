@@ -1,0 +1,16 @@
+{
+ "id": "ine-ana-pro",
+ "tag": "ine-Latn-x-proto-ana",
+ "name": "Proto-Anatolian",
+ "family": "anatolian",
+ "order": {"teens": "ones", "above": "tens"},
+ "license": "CC-BY-SA-4.0",
+ "sources": [{"cite": "Wiktionary, Proto-Indo-European entries", "url": "https://en.wiktionary.org/wiki/Category:Proto-Indo-European_numerals"}],
+ "notes": "Only these four have been reconstructed there. 4 rests on a Lycian word alone: Hittite and Luwian have an unrelated one, mēyawas in Hittite, and Ringe 2017 (p. 67) thinks that leaves the original word for 4 open.",
+ "words": {
+  "3": {"text": "*trḗs"},
+  "4": {"text": "*gʷetʷóres"},
+  "7": {"text": "*septam"},
+  "9": {"text": "*ʔnū́n"}
+ }
+}

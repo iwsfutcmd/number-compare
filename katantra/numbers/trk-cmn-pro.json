@@ -1,0 +1,31 @@
+{
+ "id": "trk-cmn-pro",
+ "tag": "trk-Latn-x-proto-cmn",
+ "name": "Proto-Common Turkic",
+ "family": "turkic",
+ "order": {"teens": "tens", "above": "tens"},
+ "license": "CC-BY-SA-4.0",
+ "sources": [{"cite": "Johanson 2021, pp. 530–534"}, {"cite": "Wiktionary", "url": "https://en.wiktionary.org/wiki/Category:Proto-Turkic_numerals"}],
+ "notes": "The ancestor of every language here except Chuvash and Volga Bulghar. The first form is Johanson’s, who calls these the oldest known Turkic numerals. They have the Common Turkic z and š. ː marks length and ḳ is a back k, and the dots under vowels are as printed. The variants are Wiktionary’s Common Turkic forms, which it has for 1–7 and 60. The e of 2, 7, 20 and 70 is as Johanson prints it, but he does not reconstruct a separate e for Proto-Turkic: see the note there. No compounds are given.",
+ "words": {
+  "1": {"text": "*biːr", "also": [{"text": "*bīr"}]},
+  "2": {"text": "*ekːi", "also": [{"text": "*eki"}]},
+  "3": {"text": "*üč"},
+  "4": {"text": "*töːrt", "also": [{"text": "*tȫrt"}]},
+  "5": {"text": "*bäːš", "also": [{"text": "*bēš"}]},
+  "6": {"text": "*altï", "also": [{"text": "*altï̄"}]},
+  "7": {"text": "*yetːi", "also": [{"text": "*yeti"}]},
+  "8": {"text": "*säkːịz"},
+  "9": {"text": "*toḳːụz"},
+  "10": {"text": "*oːn"},
+  "20": {"text": "*yegirmi"},
+  "30": {"text": "*(h)otːụz"},
+  "40": {"text": "*ḳïr(ï)ḳ"},
+  "50": {"text": "*älːig"},
+  "60": {"text": "*altmịš", "also": [{"text": "*altmïš"}]},
+  "70": {"text": "*yetmịš"},
+  "80": {"text": "*säkịz oːn"},
+  "90": {"text": "*tokụz oːn"},
+  "100": {"text": "*yüːz"}
+ }
+}

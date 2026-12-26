@@ -1,0 +1,31 @@
+{
+ "id": "ine-beekes",
+ "tag": "ine-Latn-x-proto-beekes",
+ "name": "Proto-Indo-European (Beekes)",
+ "family": "indo-european",
+ "order": {"teens": "ones", "above": "ones"},
+ "license": "CC-BY-SA-4.0",
+ "sources": [{"cite": "Beekes 2011, p. 238"}],
+ "notes": "In the book’s own notation, which writes u and i for w and y, and mostly leaves syllabic consonants unmarked. The table gives 40–90 as a first half with a hyphen, and the starred words add the ending of its 30.",
+ "words": {
+  "1": {"text": "*Hoi(H)nos"},
+  "2": {"text": "*duoh₁"},
+  "3": {"text": "*treies"},
+  "4": {"text": "*kʷetuōr"},
+  "5": {"text": "*penkʷe"},
+  "6": {"text": "*(s)uéks"},
+  "7": {"text": "*séptm"},
+  "8": {"text": "*h₃eḱteh₃"},
+  "9": {"text": "*(h₁)néun"},
+  "10": {"text": "*déḱmt"},
+  "20": {"text": "*duidḱmti"},
+  "30": {"text": "*trih₂dḱomth₂"},
+  "40": {"text": "*kʷeturdḱomth₂", "built": "word"},
+  "50": {"text": "*penkʷedḱomth₂", "built": "word"},
+  "60": {"text": "*ueksdḱomth₂", "built": "word"},
+  "70": {"text": "*septmdḱomth₂", "built": "word"},
+  "80": {"text": "*h₃eḱth₃dḱomth₂", "built": "word"},
+  "90": {"text": "*h₁neundḱomth₂", "built": "word"},
+  "100": {"text": "*dḱmtóm"}
+ }
+}
