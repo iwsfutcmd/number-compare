@@ -28,7 +28,7 @@ The build needs only Python 3.12 or later. The check needs Playwright with Chrom
 
 | Path | What it is |
 |---|---|
-| `katantra/` | The number words, one file a language: a copy of a part of [Katantra](https://github.com/iwsfutcmd/katantra), where they are kept. Don't edit by hand |
+| `katantra/` | [Katantra](https://github.com/iwsfutcmd/katantra), a Git submodule. Its `numbers/` has the number words, one file a language |
 | `families.json` | Which languages each tab shows, in order |
 | `template.html` | The page: styles, script and notes, without the language lists |
 | `build/page.py` | Makes `page/` of the three |
@@ -47,8 +47,9 @@ Some scripts are conversions from a romanised source, and the notes say so.
 
 ## Add or change a language
 
-1. In a checkout of Katantra, edit or add `numbers/<language>.json`, run `npm test`, commit and push.
-2. Here: `python3 katantra/vendor.py update katantra --from ../katantra`.
+1. `git -C katantra switch main && git -C katantra pull`. Edit or add `katantra/numbers/<language>.json`, run `npm test` there, commit
+   and push there.
+2. Here: `git add katantra`, which names the new commit.
 3. For a new language, put its id in `families.json`.
 4. `./build.sh`, then `node tests/check.js`.
 
