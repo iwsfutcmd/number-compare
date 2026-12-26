@@ -18,4 +18,4 @@ normalising, transliterating and correcting. Forms from [CLDR](https://github.co
 [Numeral Systems of the World's Languages](https://lingweb.eva.mpg.de/channumerals/), ed. Eugene Chan; each file names the
 linguist who supplied its list.
 
-The grammars and tables are CC0 and hold none of this.
+The grammars and tables are CC BY 4.0 and hold none of this.

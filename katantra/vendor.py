@@ -47,12 +47,14 @@ PARTS = {
     "keyboards": ["keyboards/"],
     "characters": ["characters/"],
     "numbers": ["numbers/"],
+    "transforms": ["transforms/"],
+    "words": ["words/{}/", "words/README.md"],
     "vectors": ["vectors/"],
 }
 #: The parts whose files are Katantra's sources, unchanged.
-SOURCES = ("languages/", "schemes/", "keyboards/", "characters/", "numbers/", "vectors/")
+SOURCES = ("languages/", "schemes/", "keyboards/", "characters/", "numbers/", "words/", "vectors/")
 #: The licences that go with each part.
-LICENCES = {"tables": ["LICENSE-DATA"], "grammar": ["LICENSE-DATA"], "lexicons": ["LICENSE-DATA"], "orthographies": ["LICENSE-DATA"], "schemes": ["LICENSE-DATA"], "keyboards": ["LICENSE-DATA"], "characters": ["LICENSE-APACHE"], "numbers": ["LICENSE-CC-BY-SA", "LICENSE-UNICODE"], "notes": ["LICENSE-DATA"], "vectors": ["LICENSE-DATA"]}
+LICENCES = {"tables": ["LICENSE-CC-BY"], "grammar": ["LICENSE-CC-BY"], "lexicons": ["LICENSE-CC-BY"], "orthographies": ["LICENSE-CC-BY"], "schemes": ["LICENSE-CC-BY"], "keyboards": ["LICENSE-CC-BY"], "characters": ["LICENSE-APACHE"], "numbers": ["LICENSE-CC-BY-SA", "LICENSE-UNICODE"], "transforms": ["LICENSE-UNICODE"], "words": ["LICENSE-CC-BY", "LICENSE-CC-BY-SA"], "notes": ["LICENSE-CC-BY"], "vectors": ["LICENSE-CC-BY"]}
 CODE = ["LICENSE-MIT", "LICENSE-APACHE"]
 #: This script, which goes with every copy: a project checks and updates itself with it.
 SELF = "vendor.py"
@@ -90,7 +92,7 @@ def changed(root: Path, lock: dict[str, Any]) -> list[tuple[str, str]]:
     for folder in SOURCES if lock["files"] else ():
         for path in sorted((root / folder).rglob("*")):
             name = path.relative_to(root).as_posix()
-            if (path.suffix in (".yaml", ".json") or path.parent.name == "notes") and path.is_file() and name not in lock["files"]:
+            if (path.suffix in (".yaml", ".json", ".tsv", ".txt") or path.parent.name == "notes") and path.is_file() and name not in lock["files"]:
                 out.append((name, "new"))
     return out
 
@@ -150,6 +152,7 @@ def copy(source: Path, root: Path, languages: list[str], parts: list[str], *, ov
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(data)
     lock = {
+        "source": "Katantra, https://github.com/iwsfutcmd/katantra",
         "version": manifest["version"],
         "commit": manifest["commit"],
         "languages": sorted(languages),
@@ -241,6 +244,15 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     lock = json.loads((a.folder / LOCK).read_text(encoding="utf-8"))
     if a.command == "update":
+        # The release's own script knows which files it has: one of another release hands over to it.
+        theirs = a.source / "tools" / SELF
+        script = theirs.read_bytes() if theirs.is_file() else reader(a.source)(SELF)
+        if script != Path(__file__).read_bytes():
+            with tempfile.TemporaryDirectory() as tmp:
+                newer = Path(tmp) / SELF
+                newer.write_bytes(script)
+                asked = [*(["--languages", *a.languages] if a.languages else []), *(["--parts", *a.parts] if a.parts else []), *(["--discard-edits"] if a.discard_edits else [])]
+                return subprocess.run([sys.executable, newer, "update", a.folder.resolve(), "--from", a.source.resolve(), *asked], check=False).returncode
         languages, parts = ({*lock[k], *getattr(a, k)} for k in ("languages", "parts"))
         copy(a.source, a.folder, sorted(languages), sorted(parts), over=a.discard_edits)
         return 0

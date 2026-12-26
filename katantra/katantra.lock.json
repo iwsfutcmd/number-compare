@@ -1,6 +1,7 @@
 {
+ "source": "Katantra, https://github.com/iwsfutcmd/katantra",
  "version": "0.2.0",
- "commit": "54f833ab79d2ac86be2972082bbafe504efec216",
+ "commit": "19aba7266ba27f1b10fed6a5d8e3977c03d3dbc7",
  "languages": [],
  "parts": [
   "numbers"
@@ -10,7 +11,7 @@
   "LICENSE-CC-BY-SA": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
   "LICENSE-MIT": "65c7ee95d3ee1b24aad1ec6e3a76fe051dc3a9cfcf54da153b5267613a4711af",
   "LICENSE-UNICODE": "f7db81051789b729fea528a63ec4c938fdcb93d9d61d97dc8cc2e9df6d47f2a1",
-  "numbers/README.md": "1a80ab25dcc17cdec3e2fcbb69e21467466f2c3345f12f21b75e0df7f45e6087",
+  "numbers/README.md": "102f46556a17753ef2bd220f0102e1796b5c64ecbe426b1213f105f62511b7d8",
   "numbers/aae.json": "b20ca0161986920f123d9dda2d37f6c8bdfda231dcf9a4187fce7d7d5d5ce99d",
   "numbers/aat.json": "0191db9e2c1242f1482b9ae36955df5bc7f53df242d1fe37b7b9a97c075628a6",
   "numbers/acx.json": "47fae779e0ce15ecc8b557d8558f5f491f708d573abb614dc67eb023ef1b6296",
@@ -249,6 +250,6 @@
   "numbers/yi.json": "fb07de32715e024abe8d73fad8f00997b4410e5286c102c86d3f1023838ae85b",
   "numbers/zwa.json": "e31098ae9fceec233b8a87f6baaa37473358792a2dcf33afa719531fedba69a7",
   "numbers/zza.json": "018cc525d116a311f8b40deecbf4e1d73993532777ac4bc996643695cc97453e",
-  "vendor.py": "43eebffd38aa91467baafe1d68dd3cb6f3fe20421e306440419da744b3ef19ca"
+  "vendor.py": "eb28281b3921f61575ed47895f45937b14d6ac7278d444a74507d0d51b1938bd"
  }
 }
