@@ -250,7 +250,7 @@ FAMILIES = {
             "trk-pro",
             "Proto-Turkic",
             "trk-Latn-x-proto",
-            "The ancestor of all the languages here, Chuvash included. r₂ and l₂, also written ŕ and ĺ, are the sounds that came out as r and l in Chuvash but z and š everywhere else. For 60 and 70 the Siberian languages point to *altï ōn and *yẹti ōn, “six tens” and “seven tens”. No compounds are given.",
+            "The ancestor of all the languages here, Chuvash included. r₂ and l₂, also written ŕ and ĺ, are the sounds that came out as r and l in Chuvash but z and š everywhere else. For 60 and 70 the Siberian languages point to *altï ōn and *yẹti ōn, “six tens” and “seven tens”. The e, a closer vowel than ä, is disputed. Wiktionary reconstructs it, and writes it ẹ in 70. Johanson (2021, pp. 330, 338–339) has only ä and long äː, with *bäːš for 5, and Erdal (2004, pp. 50–52) derives the Old Turkic e from long äː, or from ä after y, which may be its source in 7 and 70. No compounds are given.",
             "tt",
         ),
         lang(
@@ -259,7 +259,7 @@ FAMILIES = {
             "trk-Latn-x-proto-cmn",
             "Johanson 2021, pp. 530–534; Wiktionary",
             C + "Proto-Turkic_numerals",
-            "The ancestor of every language here except Chuvash and Volga Bulghar. The first form is Johanson’s, who calls these the oldest known Turkic numerals. They have the Common Turkic z and š. ː marks length and ḳ is a back k, and the dots under vowels are as printed. The variants are Wiktionary’s Common Turkic forms, which it has for 1–7 and 60. No compounds are given.",
+            "The ancestor of every language here except Chuvash and Volga Bulghar. The first form is Johanson’s, who calls these the oldest known Turkic numerals. They have the Common Turkic z and š. ː marks length and ḳ is a back k, and the dots under vowels are as printed. The variants are Wiktionary’s Common Turkic forms, which it has for 1–7 and 60. The e of 2, 7, 20 and 70 is as Johanson prints it, but he does not reconstruct a separate e for Proto-Turkic: see the note there. No compounds are given.",
             "tt",
         ),
     ],
