@@ -28,13 +28,13 @@ The build needs only Python 3.12 or later. The check needs Playwright with Chrom
 
 | Path | What it is |
 |---|---|
+| `katantra/` | The number words, one file a language: a copy of a part of [Katantra](https://github.com/iwsfutcmd/katantra), where they are kept. Don't edit by hand |
+| `families.json` | Which languages each tab shows, in order |
 | `template.html` | The page: styles, script and notes, without the language lists |
-| `build/<family>.py` | A family's words, its transliteration and its language list with sources |
-| `build/europe.py` | The same for the other branches of Indo-European |
-| `build/page.py` | Puts the language lists into the template |
-| `sources/` | Word lists extracted from CLDR, Wiktionary and others, which the build reads |
-| `extract/` | How those lists were extracted. Needs PyICU and the original downloads in `raw/` (not kept) |
+| `build/page.py` | Makes `page/` of the three |
 | `page/` | Build output. Don't edit by hand |
+
+The scripts that first extracted and built the words are in this repository's history, up to commit 8464c4e.
 
 A data row is `[language, number, native, Latin, strict transliteration or "", flag, variants]`.
 Flag `1` puts a star on the word.
@@ -45,14 +45,15 @@ A starred word was built by rule or read by hand, and is not given in that form 
 language's note on the page says which words these are and why. A dash means the source has no form.
 Some scripts are conversions from a romanised source, and the notes say so.
 
-## Add a family
+## Add or change a language
 
-1. Write `build/<family>.py` (or add to `build/europe.py`), which writes `page/<family>.json` and `build/out/<family>.js`. Language
-   ids must be unique across families.
-2. Add it to `build.sh` and `build/page.py`.
-3. In `template.html`, add the list placeholder, one entry in `FAM`, a `[data-hue=…]` colour set and
-   the `data-fam="…"` notes. The tab and its place in Compare follow from that.
-4. Add its data file to `FAMILIES` in `tests/check.js`.
+1. In a checkout of Katantra, edit or add `numbers/<language>.json`, run `npm test`, commit and push.
+2. Here: `python3 katantra/vendor.py update katantra --from ../katantra`.
+3. For a new language, put its id in `families.json`.
+4. `./build.sh`, then `node tests/check.js`.
+
+A new family also needs, in `template.html`, its list placeholder (`/*FAMILY*/`), one entry in `FAM`, a `[data-hue=…]` colour set
+and the `data-fam="…"` notes; and its data file in `FAMILIES` in `tests/check.js`.
 
 ## Sources and licences
 
@@ -78,4 +79,5 @@ Every language names and links its source on the page. The main ones:
 - For Turkic: Eckmann 1966, *Chagatay Manual*; Erdal 2004, *A Grammar of Old Turkic*; Johanson 2021, *Turkic*;
   Schluessel 2018, *An Introduction to Chaghatay*. Page numbers are on the page
 
+The number words are under CC BY-SA 4.0 (`katantra/LICENSE-CC-BY-SA`; CLDR's forms also under `katantra/LICENSE-UNICODE`).
 No licence has been chosen yet for the code.

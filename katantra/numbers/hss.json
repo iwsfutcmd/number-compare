@@ -1,0 +1,22 @@
+{
+ "id": "hss",
+ "tag": "hss-Latn",
+ "name": "Harsusi",
+ "family": "semitic",
+ "order": {"teens": "tens"},
+ "license": "CC-BY-SA-4.0",
+ "sources": [{"cite": "Watson & Eades in Chan 2013", "url": "https://lingweb.eva.mpg.de/channumerals/Harsusi.htm"}],
+ "notes": "Oman. IPA. The variants are feminine. Above ten, speakers use Arabic, so the rest is left blank.",
+ "words": {
+  "1": {"text": "tʼɑːd", "also": [{"text": "tʼɑd"}]},
+  "2": {"text": "θruh", "also": [{"text": "θɑrt"}]},
+  "3": {"text": "ɬɑːfɑjt", "also": [{"text": "ɬɑliːt"}]},
+  "4": {"text": "ʔɑrboːt", "also": [{"text": "ʔorbɑ"}]},
+  "5": {"text": "xummuh", "also": [{"text": "xɑjmɑ"}]},
+  "6": {"text": "jitːiːt", "also": [{"text": "hɑt"}]},
+  "7": {"text": "hbɑjt", "also": [{"text": "hoːbɑ"}]},
+  "8": {"text": "θɑmɑneːt", "also": [{"text": "θɑmoːniː"}]},
+  "9": {"text": "sˤɑːʕeːt", "also": [{"text": "sɑʔ"}]},
+  "10": {"text": "ʔɑɬareːt", "also": [{"text": "ʔoːɬɑr"}]}
+ }
+}

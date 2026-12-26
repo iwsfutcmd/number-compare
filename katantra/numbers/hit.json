@@ -1,0 +1,16 @@
+{
+ "id": "hit",
+ "tag": "hit-Xsux",
+ "name": "Hittite",
+ "family": "anatolian",
+ "order": {"teens": "ones", "above": "tens"},
+ "license": "CC-BY-SA-4.0",
+ "sources": [{"cite": "Kloekhorst 2008, pp. 571, 750–751, 755, 872–873; Eichner in Gvozdanović 1992, pp. 76–85"}],
+ "notes": "1 and 3 are written as a figure plus an ending; the variants, “of one” and “of three”, are spelled out. 4 is used of the sun god’s team of four horses. 7 is known only inside šiptamiya, the name of a “seven-drink”, which is what is shown.",
+ "words": {
+  "1": {"text": "𒁹𒅖", "latin": "šīš", "built": "word", "also": [{"text": "𒅆𒄿𒂊𒂖", "latin": "šiyēl"}]},
+  "3": {"text": "𒐈𒂊𒌍", "latin": "teriyēš", "built": "word", "also": [{"text": "𒋼𒊑𒅀𒀸", "latin": "teriyaš"}]},
+  "4": {"text": "𒈪𒂊𒉿𒀸", "latin": "miewaš", "also": [{"text": "𒈪𒂊𒅀𒉿𒀸", "latin": "mieyawaš"}]},
+  "7": {"text": "𒅆𒅁𒋫𒈪𒅀", "latin": "šiptamiya", "built": "word"}
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "dlk",
+ "tag": "dlk-Latn",
+ "name": "Dahalik",
+ "family": "semitic",
+ "order": {"teens": "tens"},
+ "license": "CC-BY-SA-4.0",
+ "sources": [{"cite": "Simeone-Senelle in Chan 2007", "url": "https://lingweb.eva.mpg.de/channumerals/Dahalik.htm"}],
+ "notes": "The Dahlak islands of Eritrea. IPA. From 20, speakers use Arabic numbers, so the rest is left blank.",
+ "words": {
+  "1": {"text": "ħente"},
+  "2": {"text": "kile"},
+  "3": {"text": "salas"},
+  "4": {"text": "arbaʕ"},
+  "5": {"text": "ħamus"},
+  "6": {"text": "suʔus"},
+  "7": {"text": "sabiʕ"},
+  "8": {"text": "saman"},
+  "9": {"text": "tiseʕ"},
+  "10": {"text": "ʕaser"},
+  "11": {"text": "ʕaser u ħente"},
+  "12": {"text": "ʕaser u kile"},
+  "13": {"text": "ʕaser u salas"},
+  "14": {"text": "ʕaser u arbaʕ"},
+  "15": {"text": "ʕaser u ħamus"},
+  "16": {"text": "ʕaser u suʔus"},
+  "17": {"text": "ʕaser u sabiʕ"},
+  "18": {"text": "ʕaser u saman"},
+  "19": {"text": "ʕaser u tiseʕ"},
+  "20": {"text": "ʕaʃrin"}
+ }
+}

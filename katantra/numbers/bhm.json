@@ -1,0 +1,22 @@
+{
+ "id": "bhm",
+ "tag": "bhm-Latn",
+ "name": "Bathari",
+ "family": "semitic",
+ "order": {"teens": "tens"},
+ "license": "CC-BY-SA-4.0",
+ "sources": [{"cite": "Morris in Chan 2013", "url": "https://lingweb.eva.mpg.de/channumerals/Bathari.htm"}],
+ "notes": "Oman, with fewer than twenty fluent speakers. IPA. Above ten, speakers use Arabic, so the rest is left blank.",
+ "words": {
+  "1": {"text": "tʼɑːd", "also": [{"text": "tʼejt"}]},
+  "2": {"text": "θeroh", "also": [{"text": "θereːh"}, {"text": "θereːt"}]},
+  "3": {"text": "ɬɔːθiːt", "also": [{"text": "ɬɔːθeːt"}, {"text": "ɬhəːliːθ"}, {"text": "ɬhəːleːθ"}]},
+  "4": {"text": "ribʕɑt", "also": [{"text": "ʔɑrbəʕot"}, {"text": "ʔɑrbɑʕ"}]},
+  "5": {"text": "xəmmɔːh", "also": [{"text": "xɑːməh"}]},
+  "6": {"text": "jətiːt", "also": [{"text": "jəteːt"}, {"text": "het"}]},
+  "7": {"text": "həbəʕiːt", "also": [{"text": "həbəʕeːt"}, {"text": "hɑːbɑʕ"}]},
+  "8": {"text": "θəməniːt", "also": [{"text": "θəməneːt"}, {"text": "θemeːni"}, {"text": "θəmɔːni"}]},
+  "9": {"text": "sɑʕiːt", "also": [{"text": "sɑʕeːt"}, {"text": "sɑʕ"}]},
+  "10": {"text": "ʕiɬiriːt", "also": [{"text": "ʕɑːɬɑr"}]}
+ }
+}

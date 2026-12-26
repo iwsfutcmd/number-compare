@@ -1,0 +1,16 @@
+{
+ "id": "hlu",
+ "tag": "hlu-Hluw",
+ "name": "Hieroglyphic Luwian",
+ "family": "anatolian",
+ "order": {"teens": "ones", "above": "tens"},
+ "license": "CC-BY-SA-4.0",
+ "sources": [{"cite": "Eichner in Gvozdanović 1992, pp. 78–79, 87; Kloekhorst 2008, pp. 571, 826"}],
+ "notes": "All four are figures with endings. Only 2 also has its whole word spelled out. The endings are accusative or nominative plural. Whether 4 began maw- or miw- is disputed.",
+ "words": {
+  "2": {"text": "𔖳𔑢𔗬𔖩", "latin": "tuwinzi"},
+  "3": {"text": "𔖸𔖪", "latin": "tarinza", "built": "word"},
+  "4": {"text": "𔖻𔗬𔖩", "latin": "mawinzi", "built": "word"},
+  "9": {"text": "𔖿𔖪", "latin": "nunza", "built": "word"}
+ }
+}

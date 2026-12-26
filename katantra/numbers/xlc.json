@@ -1,0 +1,15 @@
+{
+ "id": "xlc",
+ "tag": "xlc-Lyci",
+ "name": "Lycian",
+ "autonym": "𐊗𐊕𐊐𐊎𐊆𐊍𐊆",
+ "family": "anatolian",
+ "order": {"teens": "ones", "above": "tens"},
+ "license": "CC-BY-SA-4.0",
+ "sources": [{"cite": "Eichner in Gvozdanović 1992, pp. 90–91; Kloekhorst 2008, p. 826"}],
+ "notes": "kbi means “other, second”. 12 is identified from the Letoon trilingual, where Greek has “the twelve gods”. Other number words survive, such as sñta, aitãta, nuñtãta and kbisñtãta, but what they count is disputed, so they are left out.",
+ "words": {
+  "2": {"text": "𐊋𐊂𐊆", "latin": "kbi"},
+  "12": {"text": "𐊗𐊒𐊖𐊑𐊗𐊆", "latin": "tusñti"}
+ }
+}

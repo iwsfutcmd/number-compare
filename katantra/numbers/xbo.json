@@ -1,0 +1,31 @@
+{
+ "id": "xbo",
+ "tag": "xbo-Arab",
+ "name": "Volga Bulghar",
+ "family": "turkic",
+ "digits": "arab",
+ "order": {"teens": "tens", "above": "tens"},
+ "license": "CC-BY-SA-4.0",
+ "sources": [{"cite": "Wiktionary, Proto-Turkic entries", "url": "https://en.wiktionary.org/wiki/Category:Proto-Turkic_numerals"}],
+ "notes": "Read from grave inscriptions of the 13th and 14th centuries, the closest known relative of Chuvash. Its r matches the z of other Turkic languages, as in 8, 9 and 100. The vowels are reconstructed, and readings differ. No word for 70 or for a compound is given.",
+ "words": {
+  "1": {"text": "بىر", "latin": "bir"},
+  "2": {"text": "اكى", "latin": "eki"},
+  "3": {"text": "وج", "latin": "weč"},
+  "4": {"text": "توات", "latin": "tüwät"},
+  "5": {"text": "بيال", "latin": "biel"},
+  "6": {"text": "الط", "latin": "altï"},
+  "7": {"text": "جدى", "latin": "ǰedi"},
+  "8": {"text": "سكر", "latin": "sekir"},
+  "9": {"text": "طخر", "latin": "tuxur"},
+  "10": {"text": "وان", "latin": "wan"},
+  "20": {"text": "جيرم", "latin": "ǰiyirmi"},
+  "30": {"text": "وطر", "latin": "vutur"},
+  "40": {"text": "خرخ", "latin": "xïrïx"},
+  "50": {"text": "الو", "latin": "elü"},
+  "60": {"text": "الطمل", "latin": "altmulï"},
+  "80": {"text": "سكر وان", "latin": "sekir wan"},
+  "90": {"text": "طوخر وان", "latin": "toxur wan"},
+  "100": {"text": "جور", "latin": "ǰür"}
+ }
+}
