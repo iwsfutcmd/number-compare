@@ -61,9 +61,10 @@ def combining(row):
 
 
 letters = set()
+languages = {d["id"]: d for d in (json.loads(p.read_text(encoding="utf-8")) for p in Path("katantra/numbers").glob("*.json"))}
 page = Path("template.html").read_text(encoding="utf-8")
 for family, ids in json.loads(Path("families.json").read_text(encoding="utf-8")).items():
-    data = [json.loads(Path(f"katantra/numbers/{i}.json").read_text(encoding="utf-8")) for i in ids]
+    data = [languages[i] for i in ids]
     wrong = [d["id"] for d in data if d["family"] != family]
     assert not wrong, f"{family}: {wrong} are of another family"
     letters.update(c for d in data for r in rows(d) for c in combining(r))
